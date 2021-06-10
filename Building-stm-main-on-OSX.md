@@ -15,7 +15,7 @@ echo "alias sed='/usr/local/opt/gnu-sed/libexec/gnubin/sed'" >> ~/.bashrc
 brew install coreutils
 ```
 *for Qt to work from within buildenv-shell (for ROS work)*
-Install [XQuartz](https://www.xquartz.org)
+Install [XQuartz](https://www.xquartz.org) and *libxcb*
 ```
 brew install libxcb
 ```
