@@ -1,5 +1,6 @@
-Tools for building `stm-main` OOTB
----
+[Same set of setting](https://github.com/tejasce/stm-main/wiki/Building) applies to OSX as Linux. On OSX, however, some of the GNU tools are preferred and this page documents what was installed for repo to build OOTB on OSX.
+
+#### Tools for building `stm-main` OOTB
 *gnu make*
 ```
 brew install make
