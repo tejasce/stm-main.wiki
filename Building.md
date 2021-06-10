@@ -1,4 +1,4 @@
-On `Linux` build machines, it should work OOTB. For `OSX` build machine, see this [link](https://github.com/tejasce/stm-main/wiki/Building-stm-main-on-OSX).
+On `Linux` build machines, it should work OOTB. For `OSX` build machine, see this [link](https://github.com/tejasce/stm-main/wiki/Building-on-OSX).
 
 #### Build environment in a container
 The build environment for repo is version controled within the repo and is implemented using a [Dockerfile](https://github.com/tejasce/stm-main/blob/master/build/Dockerfile.buildenv). Once the build environment docker image is created, source is built in "build environment shell". This makes the build environment agnostic to OS of the host machine.
